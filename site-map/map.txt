@@ -1,0 +1,315 @@
+BehindTheHands.com - Site Map
+================================
+Generated: 2026-07-22
+Base URL: https://www.behindthehands.com
+
+================================
+1. Homepage (/)
+================================
+URL: https://www.behindthehands.com/
+Title: Behinds the Hands | Practice without a piano. Play like you never could.
+
+Modules:
+  - Hero Section
+    - Headline: "Practice without a piano. Play like you never could."
+    - Description: "A next-gen practice and analysis tool for pianists of all levels. Train smarter. Understand deeper. No keyboard required. Cross-device. Constantly evolving."
+    - CTA: "Get started for free" (links to Apple App Store)
+    - Anchor: #hero
+
+  - How It Works Section
+    - Heading: "That's how it works"
+    - Description: "The app is a cross-device workstation for piano practice that transforms traditional music notation into a custom visual format, allowing users to learn and play away from the keyboard."
+    - Anchor: #how-it-works
+
+  - Devices Section
+    - Heading: "Practice anywhere. On any device."
+    - Description: "From studio desk to café table – Behind the Hands works seamlessly across Mac, iPad, and iPhone. No wires. No limits. Just music."
+    - CTA: "Get the app" (links to Apple App Store)
+    - Anchor: #devices
+
+  - Features Section
+    - Heading: "Features"
+    - Feature: Seamless playback - "Instant audio feedback with tempo control and accurate timing. No MIDI lag — just hit play and listen."
+    - Feature: Full offline mode - "Use the full app even without internet. Practice on a plane, in a basement, or in the middle of nowhere."
+    - Feature: Advanced notation system - "A modern approach to notation — intuitive visuals, smarter structure, and better readability for real practice and performance."
+    - Feature: Smart part reports - "Generate clean, focused reports by isolating specific hands or voice parts — left hand, soprano, tenor, and more."
+    - Feature: Deep customization - "Adjust notation styles, playback preferences, and UI layout. Whether you're a beginner or a pro — make it yours."
+    - Anchor: #features
+
+  - Tutorials Section
+    - Heading: "Learn the app in minutes"
+    - Description: "Whether you're just starting or fine-tuning your workflow — these short videos show you exactly how to get the most out of the app. No sales talk. Just clean, hands-on guidance."
+    - Video 1: "Behind the Hands / Introduction" (YouTube: https://www.youtube.com/watch?v=1QidrCtiQoc)
+    - Video 2: "Behind the Hands / How it Works" (YouTube: https://www.youtube.com/watch?v=lmETvEFIRCQ)
+    - Anchor: #tutorials
+
+  - User Guide Preview Section
+    - Heading: "Explore the BtH User Guide"
+    - Description: "The User Guide is organized into three sections designed to help you understand both the ideas behind BtH and the practical tools available on every device."
+    - CTA: "Open full guide" (links to /user-guide)
+    - Tab 1: Conceptual Model (links to /user-guide#tab=tab-btn-1)
+    - Tab 2: MacBooks & iPads (links to /user-guide#tab=tab-btn-2)
+    - Tab 3: iPhones (links to /user-guide#tab=tab-btn-3)
+
+  - Footer
+    - Navigation Links:
+      - How it works (anchor: #how-it-works)
+      - Supported platforms (anchor: #devices)
+      - Features (anchor: #features)
+      - Tutorials (anchor: #tutorials)
+      - User guide (link: /user-guide)
+      - Support (link: /behind-the-hands-support)
+    - CTA: "Get started for free" (links to Apple App Store)
+    - Copyright: "© Behind the Hands, 2026"
+    - Legal Links:
+      - Privacy Policy (link: /behind-the-hands-privacy-policy)
+      - Terms of Service (link: /behind-the-hands-terms-of-service)
+    - Contact: support@behindthehands.com (mailto)
+
+================================
+2. User Guide (/user-guide)
+================================
+URL: https://www.behindthehands.com/user-guide
+Title: BtH User Guide
+
+Modules:
+  - Header
+    - Logo/Link: "home" (links to /)
+    - Menu button
+
+  - Introduction
+    - Heading: "User guide"
+    - Description: "This guide will show you how our groundbreaking methodology allows you to learn, practice, and perfect your skills entirely without needing a physical instrument."
+
+  - Tab Navigation
+    - Tab 1: "BtH Conceptual model" (selected by default)
+    - Tab 2: "Mac, iPad"
+    - Tab 3: "iPhone"
+
+  - Tab 1: BtH Conceptual Model (tabpanel)
+    - 1. How BtH works
+      - 1.1 What a Movement is
+        - Movement: central working unit of the BtH app
+        - Connects: Pitch, Rhythm, Performance parameters, Visual representation, Keyboard interaction
+        - Transformed into Momenta notation
+        - Tools emphasize: Learn to "read music" faster, Watch and listen to piano music unfold, Express the unfolding yourself, Practice deliberately, Isolate specific musical parameters, Analyze musical layers, Connect notation with keyboard interaction
+      - 1.1.1 Key characteristics of a Movement
+        - Displayed in the Momenta panel
+        - Organized into measures, Moments, and notes
+        - Can be played using Play Momenta or Play Express
+        - Can be practiced fully or partially (Sections to Play, looping)
+        - Can be filtered and played in REPORT mode
+        - Stores its own visual settings (Level appearance, fonts, colors, scale)
+      - 1.1.2 How Movements are organized
+        - Measures: organizes Movement into regular rhythmic units
+        - Moments: vertical slice of musical time, core unit of playback focus
+        - Notes: single musical sound within a moment
+        - Levels: specific musical property of a note or moment
+          - Default levels: Time Signature, Key Signature, Measure, Register, Note, Solfege, Fingering, Duration, Volume, Voice, Starting Point
+          - Looking ahead: Phrasing, Inflection, Metronome, General Direction, Pedaling, Figured Bass, Dynamics, Comment
+          - Levels Dictionary: custom Level sets
+      - Summary: the structure of a Movement
+        - Whole piece → Movement
+        - Rhythmic bars → Measures
+        - One or more notes sounded at the same time → Moments
+        - Individual sounds → Notes
+        - Specific details → Levels
+
+    - 1.2 The modes of the app
+      - Three modes: PLAY, READ-ONLY, REPORT
+      - 1.2.1 The PLAY mode — performance space
+        - Play Express: advanced playback environment
+        - Playground: free-play piano environment
+      - 1.2.2 The READ-ONLY mode — study space
+        - Movement displayed on Momenta panel
+        - Analyze Movement structure in Levels
+        - Play Movement using Play Momenta piano
+        - Playback focuses on precision and structural clarity
+      - 1.2.3 The REPORT mode — precision practice space
+        - Apply filters using Level values
+        - System generates a derived view (report)
+        - Only notes and moments matching criteria remain visible
+        - Playback follows filtered structure
+      - Summary: which mode should you choose?
+        - Perform and interact in real-time → PLAY
+        - View and understand the structure → READ-ONLY
+        - Filter and isolate specific parts → REPORT
+
+    - 1.3 The pianos & playback model
+      - Three pianos: Playground, Play Momenta, Play Express
+      - 1.3.1 Playground Piano
+        - Free-play keyboard for exploration
+        - Tap or click keys to produce sound
+        - Play melodies or chords
+        - Experiment without following a Movement
+        - Available in: PLAY mode → Playground
+      - 1.3.2 Play Momenta Piano
+        - Structured playback connected to Momenta panel
+        - Reproduces Movement sequentially, Moment by Moment
+        - Focus shifts across moments
+        - Sound produced according to Level values
+        - Corresponding keys highlighted
+        - Available in: READ-ONLY and REPORT modes
+      - 1.3.3 Play Express Piano
+        - Advanced, performance-oriented playback
+        - Visually integrates Movement structure around piano keyboard
+        - Keys highlighted
+        - Note-related Level values appear above/below keys
+        - Sound, focus, and visuals synchronized
+        - Optimized for responsiveness, up to 208 BPM
+        - Available in: PLAY mode → Play Express mode
+      - 1.3.4 Playback types
+        - Automatic playback: app plays at set tempo (BPM)
+        - Manual playback: step-by-step navigation, user controls pace
+      - Summary: which piano and playback should you use?
+        - Explore and play freely → Playground Piano (Free play)
+        - Study the score sequentially → Play Momenta Piano (Automatic or Manual)
+        - Perform with visual guides → Play Express Piano (Automatic or Manual)
+
+    - Appendix 1: Momenta notation
+      - US Patent No 7,576,280 (section 11.1)
+      - Link: https://patents.google.com/patent/US7576280B2/en
+
+  - Table of Contents sidebar
+    - 1.1 What a Movement is
+    - 1.2 The modes of the app
+    - 1.3 The pianos & playback model
+
+  - Footer (same as homepage footer)
+
+================================
+3. Support (/behind-the-hands-support)
+================================
+URL: https://www.behindthehands.com/behind-the-hands-support
+Title: Behind the Hands | Support
+
+Modules:
+  - Header (same as other pages)
+  - Main Content
+    - Heading: "Support"
+    - Message: "Thank you for using BtH!"
+    - Description: "If you need assistance, have questions, or want to report an issue, please contact out support team."
+    - Response time: "We ususally respond within 2 days."
+    - Contact email: support@behindthehands.com (mailto link)
+  - Footer (same as homepage footer)
+
+================================
+4. Privacy Policy (/behind-the-hands-privacy-policy)
+================================
+URL: https://www.behindthehands.com/behind-the-hands-privacy-policy
+Title: Behind the Hands | Privacy Policy
+
+Modules:
+  - Header (same as other pages)
+  - Main Content
+    - Heading: "Privacy Policy"
+    - 1. Introduction
+      - BtH respects your privacy
+      - Access provided at account registration
+    - 2. Summary: Information Collected and Retention Periods
+      - Categories: Identifiers, Payment Info, User experience, Communications
+      - Examples, Purposes, Retention periods
+    - 3. Legal Basis for Processing (for EEA/UK/Swiss Users)
+      - Legal Obligations, Contract, Legitimate Interests
+    - 4. Video Content
+      - Video watching information retained with third-party providers
+    - 5. Sources of Personal Information
+      - You, Your device, Payment processors, Analytics partners
+    - 6. How We Use Personal Information
+      - Provide, personalize, operate; Authenticate; Enforce; Communicate; Analytics; Comply
+    - 7. Disclosures of Personal Information
+      - Service providers, Analytics partners, Law enforcement, Corporate affiliates
+    - 8. Cookies, SDKs & Advertising
+      - No cookies for advertising purposes
+    - 9. Your Privacy Choices & State Rights
+      - Access, delete, correct, appeal
+      - Contact: privacy@behindthehands.com
+    - 10. Your GDPR/UK Privacy Rights
+      - Right of access, rectification, erasure, restrict, portability, object, no automated decision-making, lodge complaint
+    - 11. Data Retention
+      - Payment/invoice data: 7 years
+      - Security logs: ~100 days
+      - De-identified/aggregated data: indefinite
+    - 12. Data Transfers
+      - Processed in United States
+      - Standard Contractual Clauses for EEA/UK/Swiss users
+    - 13. Service Providers & Recipients
+      - Cloud hosting (AWS), Payment processors (Apple Pay), Analytics partners (Google Analytics)
+    - 14. Security
+      - Administrative, technical, organizational measures
+      - Encryption in transit and at rest
+    - 15. Children's Privacy
+      - Intended for users 18 or older
+      - No knowingly collecting from children under 13 (or 16 where required)
+    - 16. Changes to this Policy
+      - May update from time to time
+      - Material changes notified via email or in-product notice
+    - 17. Contact Information
+      - privacy@behindthehands.com
+      - Chief Privacy Officer
+      - Behind the Hands LLC
+      - 15 Appaloosa Lane, South Hamilton, MA 01982, USA
+  - Footer (same as homepage footer)
+
+================================
+5. Terms of Service (/behind-the-hands-terms-of-service)
+================================
+URL: https://www.behindthehands.com/behind-the-hands-terms-of-service
+Title: Behind the Hands | Terms of Service
+
+Modules:
+  - Header (same as other pages)
+  - Main Content
+    - Heading: "Terms of Service"
+    - Intro: "These Terms of Service apply to all users of the Behind the Hands, LLC ("BTH") website and app."
+    - 1. Your Acceptance
+      - Agreement to terms and privacy notice
+      - Services operated by BTH through service providers
+    - 2. General Use of the Website — Permissions and Restrictions
+      - A. No alteration or modification
+      - B. No automated systems (robots, spiders)
+      - C. Current on subscription payments
+      - D. No unauthorized access
+      - E. No denial-of-service attacks
+      - F. Prohibited uses (law violations, harming minors, spam, impersonation, etc.)
+    - 3. Your Use of Content
+      - A. Content and Marks owned by BTH
+      - B. Personal, non-commercial use only
+      - C. No alteration, copying, distribution
+      - D. No circumvention of security features
+    - 4. Copyright Infringement Notification
+      - Contact: Data Privacy Officer, Behind the Hands LLC, 15 Appaloosa Lane, South Hamilton, MA 01982
+    - 5. Third Party Websites
+      - Links to third-party websites
+      - No responsibility for third-party content
+    - 6. Warranty Disclaimer
+      - Services provided "as is"
+      - No warranties, express or implied
+    - 7. LIMITATION OF LIABILITY
+      - No liability for direct, indirect, incidental, special, punitive, or consequential damages
+      - Operated in United States of America
+    - 8. Indemnity
+      - Defend, indemnify, and hold harmless BTH
+    - 9. Ability to Accept Terms of Service
+      - Users 18 or older, or emancipated minors with parental consent
+    - 10. Governing law; Jurisdiction
+      - Governed by Massachusetts law
+      - Binding individual arbitration (JAMS)
+      - Exclusive jurisdiction in Boston, Massachusetts courts
+      - Entire agreement, severability, no waiver, right to amend
+      - Cause of action within 1 year
+      - No class action lawsuits
+    - 11. Your Comments and Concerns
+      - Contact: support@behindthehands.com
+  - Footer (same as homepage footer)
+
+================================
+External Links
+================================
+  - Apple App Store: https://www.apple.com/app-store/
+  - YouTube - Introduction: https://www.youtube.com/watch?v=1QidrCtiQoc
+  - YouTube - How it Works: https://www.youtube.com/watch?v=lmETvEFIRCQ
+  - YouTube Channel: /channel/UCcntE-zJqqI_AX3QCNAyfYA
+  - US Patent No 7,576,280: https://patents.google.com/patent/US7576280B2/en
+  - Email: support@behindthehands.com
+  - Email: privacy@behindthehands.com
